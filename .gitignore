@@ -1,0 +1,42 @@
+# Jetson 本机生成的环境、程序和运行记录
+/.venv/
+/build/
+/data/
+/Log/
+/logs/
+__pycache__/
+*.py[cod]
+*.so
+*.so.*
+*.o
+*.a
+*.log
+*.whl
+*.tar.gz
+*.zip
+.pytest_cache/
+.DS_Store
+
+# 厂商 SDK、底盘安装包与模型留在工位
+/vendor/
+/camera_zone/jaka_s5_sim/
+/camera_zone/models/*.task
+
+# 私有标定、编辑器本机设置和凭据
+/camera_zone/zone_ground.json
+/camera_zone/zone_config.json
+/camera_zone/extrinsic_calib*.json
+/.vscode/settings.json
+/site.local*.json
+/src/site_local.hpp
+*.local.json
+.env
+.env.*
+*.pem
+*.key
+*.p12
+id_rsa
+id_ed25519
+
+# 不忽略 examples/inputs 的 JSONL 及 tests 下的固定回归样本。
+# src/track_values.hpp 参与本工程校验，随 tracking.ini 共同管理。
